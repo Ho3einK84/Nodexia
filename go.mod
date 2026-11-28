@@ -7,7 +7,7 @@ require (
 	github.com/go-sql-driver/mysql v1.10.2
 	github.com/pkg/sftp v1.13.12
 	golang.org/x/crypto v0.59.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
