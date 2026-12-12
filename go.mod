@@ -3,7 +3,7 @@ module github.com/Ho3einK84/Nodexia
 go 1.26.11
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/go-sql-driver/mysql v1.10.2
 	github.com/pkg/sftp v1.13.12
 	golang.org/x/crypto v0.59.0
